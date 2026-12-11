@@ -44,3 +44,8 @@
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/YourOrg/CinePi5/main/cinepi5-installer.sh | sudo bash
+
+
+## iPhone Sync — Blueback Radio camera contribution
+
+Use iPhones as wireless WebRTC cameras for CinePi5 and OBS. The optional [iPhone Sync module](iphone-sync/README.md) includes a Pi installer, private HTTPS pairing, QR codes, camera/mic controls and receiver windows. It does not change the original camera installation.

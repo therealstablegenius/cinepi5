@@ -1,0 +1,22 @@
+[Unit]
+Description=CinePi5 iPhone Sync (Blueback Radio WebRTC)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=cinepisync
+Group=cinepisync
+EnvironmentFile=/etc/cinepi5/iphone-sync/service.env
+WorkingDirectory=/opt/cinepi5/iphone-sync
+ExecStart=/usr/bin/python3 /opt/cinepi5/iphone-sync/server.py
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

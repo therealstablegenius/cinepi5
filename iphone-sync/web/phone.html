@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CinePi5 iPhone Sync</title><link rel="stylesheet" href="/style.css"><script defer src="/phone.js"></script></head>
+<body><header><a href="/" class="brand">CINEPI5 <span>SYNC</span></a><button id="logout">Sign out</button></header>
+<main><p class="label">BLUEBACK RADIO CAMERA TRANSPORT</p><h1>iPhone Sync</h1><p>Pair each camera with a receiver window. Keep both devices on the same private Wi-Fi.</p>
+<div class="grid">
+<article id="send-panel"><h2>Send from iPhone</h2><form id="send-form">
+<label>Receiver code<input name="code" maxlength="8" pattern="[a-fA-F0-9]{8}" autocapitalize="off" autocomplete="off" required></label>
+<label>Camera<select name="facing"><option value="environment">Rear camera</option><option value="user">Front camera</option></select></label>
+<label>Resolution target<select name="height"><option value="720">720p</option><option value="1080">1080p</option><option value="480">480p</option></select></label>
+<label><input type="checkbox" name="audio"> Send microphone audio</label><button id="start-sender">Send camera</button></form>
+<div id="phone-controls" hidden><button id="flip">Flip camera</button><button id="mic" hidden>Mute mic</button><button id="torch" hidden>Turn light on</button></div></article>
+<article id="receive-panel"><h2>Receive on Pi or desktop</h2><p>Scan the QR code with iPhone Camera or enter the code manually. Capture the receiver window in OBS.</p><button id="start-receiver">Create receiver code</button><output id="code"></output><img id="qr" hidden alt="Scan to pair your iPhone"><div><button id="receiver-audio" hidden>Enable receiver audio</button><button id="clean" hidden>Full-screen feed</button></div></article></div>
+<video id="phone-video" autoplay playsinline muted hidden aria-label="Phone camera feed"></video>
+<button id="stop-feed" class="danger" hidden>Stop feed</button><p id="feed-status" role="status" aria-live="polite"></p></main></body></html>
