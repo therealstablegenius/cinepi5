@@ -1,5 +1,11 @@
 # CinePi5 – Ultimate Production Camera Platform for Raspberry Pi 5
 
+| Edition | Install guide |
+| --- | --- |
+| Raspberry Pi 5 camera | [Pi quick start](#quick-start) |
+| iPhone camera contribution | [CinePi5 iPhone Sync](iphone-sync/README.md) |
+| Cross-platform cloud and production console | [CinePi5 Cloud Edition](cloud-edition/README.md) |
+
 ![CinePi5 Banner](https://raw.githubusercontent.com/YourOrg/CinePi5/main/docs/cinepi5_banner.png) <!-- Replace or remove if not available -->
 
 ---
@@ -44,6 +50,7 @@
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/YourOrg/CinePi5/main/cinepi5-installer.sh | sudo bash
+```
 
 
 ## iPhone Sync — Blueback Radio camera contribution

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cloud Console · CinePi5</title>
+  <link rel="stylesheet" href="/cloud.css">
+  <script defer src="/cloud.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="/cloud"><span class="mark">C5</span><span>CinePi5<small>Cloud Edition</small></span></a>
+    <nav aria-label="Console">
+      <a href="/cloud" aria-current="page">Cloud console</a>
+      <a href="/#live">Live production</a>
+      <a href="/#cameras">Cameras</a>
+      <a href="/#beacons">Beacons</a>
+    </nav>
+    <a class="station" href="/#admin">Blueback Radio Headend ↗</a>
+  </aside>
+  <main>
+    <header><span>Production workspace</span><form id="sign-out"><button class="quiet">Sign out</button></form></header>
+    <section class="hero">
+      <h1>Cloud console</h1>
+      <p>Connect production storage, archive footage, and inspect services across AWS and Azure.</p>
+    </section>
+    <div class="layout">
+      <section class="panel" aria-labelledby="connections-title">
+        <h2 id="connections-title">Connections</h2>
+        <label>Active connection<select id="active" disabled></select></label>
+        <button type="button" id="remove" class="quiet" disabled>Remove connection</button>
+        <details open id="setup">
+          <summary>Add or update a connection</summary>
+          <form id="connection">
+            <label>Connection name<input name="label" maxlength="64" placeholder="Studio archive" required></label>
+            <label>Provider<select name="provider"><option value="aws">Amazon Web Services</option><option value="azure">Microsoft Azure</option></select></label>
+            <label><span id="scope-label">Region</span><input name="scope" placeholder="us-east-1" required></label>
+            <label><span id="target-label">S3 bucket</span><input name="target" required></label>
+            <label><span id="profile-label">AWS profile (optional)</span><input name="profile"></label>
+            <p class="hint">Uses the identity configured on the CinePi5 host.</p>
+            <button class="primary">Save connection</button>
+          </form>
+        </details>
+      </section>
+      <div class="work">
+        <section class="panel" aria-labelledby="storage-title">
+          <h2 id="storage-title">Media storage</h2>
+          <form id="browse" class="row">
+            <label>Object prefix<input name="prefix" placeholder="shows/"></label>
+            <button class="primary" disabled>Test and browse</button>
+          </form>
+          <form id="upload" class="row">
+            <label>Media file<input name="file" type="file" required></label>
+            <label>Destination key<input name="key" placeholder="Uses filename if blank"></label>
+            <button class="quiet" disabled>Upload</button>
+          </form>
+          <p id="storage-status" class="hint" role="status">Choose a connection to browse its storage.</p>
+          <ul id="files" class="results" aria-label="Media objects"></ul>
+        </section>
+        <section class="panel" aria-labelledby="inventory-title">
+          <h2 id="inventory-title">Service inventory</h2>
+          <form id="inventory" class="row">
+            <label>Service<select name="service"></select></label>
+            <button class="quiet" disabled>List resources</button>
+          </form>
+          <p id="inventory-status" class="hint" role="status"></p>
+          <ul id="resources" class="results" aria-label="Cloud resources"></ul>
+        </section>
+      </div>
+    </div>
+    <p class="notice" id="status" role="status"></p>
+  </main>
+</body>
+</html>
