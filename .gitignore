@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.pem
+*.key
+*.crt
+.env
+__pycache__/
+*.pyc

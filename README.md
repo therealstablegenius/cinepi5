@@ -1,51 +1,20 @@
-# CinePi5 – Ultimate Production Camera Platform for Raspberry Pi 5
+# CinePi5 — Cinema & Multicamera Production
 
-![CinePi5 Banner](https://raw.githubusercontent.com/YourOrg/CinePi5/main/docs/cinepi5_banner.png) <!-- Replace or remove if not available -->
+**Choose your edition.** Developed by Howard Rice / CineSoft Labs. Both editions use the Blueback Radio iPhone camera contribution workflow: secure QR pairing and direct WebRTC video on a private network.
 
----
+| Edition | Runs on | Version | Installation |
+|---|---|---|---|
+| [Raspberry Pi 5](editions/raspberry-pi/README.md) | Raspberry Pi OS 64-bit | Existing camera installer 5.1.0-prod; iPhone Sync 1.0 | [Pi guide](editions/raspberry-pi/README.md) |
+| [Native Desktop](editions/native/README.md) | Windows, macOS, Linux | 1.0.0 preview | [Desktop guide](editions/native/README.md) |
 
-## What is CinePi5?
+## Pick your platform
 
-**CinePi5** transforms a Raspberry Pi 5 into a fully-automated, field-ready cinema camera system with pro-level features, robust security, and cloud-ready batch workflow.
+**Raspberry Pi edition:** physical camera hardware and existing Linux camera stack, optional wireless phone contribution service, receiver browser windows and OBS workflow.
 
-- **One-Command Installer/Updater**: From bare metal to production camera in a single script.
-- **Hardened Security**: Dedicated system user, firewall, systemd sandbox, atomic file handling.
-- **OTA Updates & Rollbacks**: Always up to date—never bricked.
-- **Incremental Backups & Fast Restore**: Daily, verifiable backups with chain rotation.
-- **Modern Camera Stack**: GPU-accelerated preview, web API/GUI controls (ISO, Shutter, AWB), Meike cine lens support.
-- **Remote Management**: GUI menu (Zenity) or CLI—works on both desktop and headless installs.
+**Native desktop edition:** standalone Electron desktop application, local USB/webcam inputs, private iPhone pairing server, multicamera preview/program selection, hard cuts, video-only local program recording. No Pi required. The phone remains a Safari camera sender.
 
----
+[Build instructions and platform installers](editions/native/README.md) · [Version history](VERSIONS.md) · [Build workflow](.github/workflows/native-build.yml) · [Actions artifacts](https://github.com/therealstablegenius/cinepi5/actions)
 
-## Key Features
+## Status
 
-- **Zero-Click Install & Upgrade**: Just run the script, everything else is automated.
-- **Security by Default**: Least-privilege service user, systemd hardening, firewall locked down.
-- **Batch Backups**: Incremental, automatic, verifiable, and easy to restore.
-- **OTA Updates**: Checks for updates daily, safely rolls back on failure.
-- **Web & CLI Control**: Control your camera and workflow from browser, touchscreen, or shell.
-- **Pro Camera Controls**: Set ISO, shutter speed, and white balance via GUI, web API, or CLI.
-- **Cloud/Local Workflow**: Designed for cloud-based batch upload, editing, and asset management.
-- **Self-Healing & Recovery**: Repair utility for permissions/logs, safe shutdown, disaster restore.
-- **Real Onboarding**: Automatic HTML onboarding page with local URLs and usage tips.
-
----
-
-## Quick Start
-
-**Minimum requirements:**
-- Raspberry Pi 5 (4GB+ RAM recommended)
-- Official Pi 5 power supply
-- Clean install of 64-bit Raspberry Pi OS (Bookworm or later)
-- Pi Camera Module (v3 recommended)
-- Internet access for first install
-
-**To install:**
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/YourOrg/CinePi5/main/cinepi5-installer.sh | sudo bash
-
-
-## iPhone Sync — Blueback Radio camera contribution
-
-Use iPhones as wireless WebRTC cameras for CinePi5 and OBS. The optional [iPhone Sync module](iphone-sync/README.md) includes a Pi installer, private HTTPS pairing, QR codes, camera/mic controls and receiver windows. It does not change the original camera installation.
+Native desktop is a preview source release. Packaged installers require successful platform builds; hardware tests, code signing and notarization are outstanding. Existing Pi installers and drivers are preserved, not requalified by this release. Both editions require trusted HTTPS for iPhone camera permissions; no frame-accurate genlock, automatic footage transfer, or remote WAN relay is implemented. Do not expose the local camera server to the public internet.

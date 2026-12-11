@@ -1,0 +1,64 @@
+{
+  "name": "cinepi5-native",
+  "version": "1.0.0",
+  "description": "CinePi5 native multicamera production preview",
+  "author": "Howard Rice / CineSoft Labs",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test signals.test.cjs",
+    "dist": "electron-builder --publish never"
+  },
+  "dependencies": {
+    "node-forge": "1.4.4",
+    "qrcode": "1.5.4"
+  },
+  "devDependencies": {
+    "electron": "45.7.0",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "com.cinesoft.cinepi5",
+    "productName": "CinePi5 Native",
+    "files": [
+      "*.cjs",
+      "studio.html",
+      "studio.js",
+      "studio.css",
+      "package.json",
+      "!*.test.cjs"
+    ],
+    "extraResources": [
+      {
+        "from": "../../iphone-sync/web",
+        "to": "phone-web"
+      }
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "mac": {
+      "target": [
+        "dmg",
+        "zip"
+      ],
+      "extendInfo": {
+        "NSCameraUsageDescription": "CinePi5 uses your selected local camera for production.",
+        "NSMicrophoneUsageDescription": "CinePi5 uses a microphone only when selected."
+      }
+    },
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "category": "AudioVideo"
+    }
+  }
+}
