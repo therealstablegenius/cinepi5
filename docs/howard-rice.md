@@ -10,7 +10,7 @@ Rice’s flagship accessibility project gives people who have difficulty speakin
 
 - [CinePi5 Cloud Edition](https://github.com/therealstablegenius/cinepi5/tree/cloud-edition) brings iPhone camera contribution, Blueback Radio production controls, and cloud storage into an independent studio workflow.
 - [Blueback Radio](https://bluebackradio.com) connects Rice’s work as DJ Section8 with the tools he develops for live production.
-- [AfroLedger](https://afroledger.org) explores community rewards, treasury design, and human verification.
+- [AfroLedger](https://afroledger.org) is home to AfroKoin, which Rice began developing after serving as secretary for the Mayor’s Commission on Reparations in Kansas City, Missouri. His goal is to give businesses a way to fund reparations for Foundational Black Americans.
 - [Truck It Up! Freight Run](https://beatchochin.itch.io/truck-it-up) is Rice’s two-player freight strategy game.
 - [AXIOM0 Living City](https://github.com/therealstablegenius/axiom0) explores local-first municipal intelligence.
 
