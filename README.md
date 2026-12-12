@@ -26,3 +26,7 @@ Native desktop is a preview source release. Packaged installers require successf
 ## Blueback Sync Cloud — remote camera preview
 
 [Cloud deployment and remote camera guide](cloud/README.md) · Cloudflare SFU + TURN, licensed studio invitations and verified release downloads. Separate optional service; deployment and real-device tests required.
+
+## About the developer
+
+[Howard “Cricket” Rice, Kansas City technology entrepreneur](https://github.com/therealstablegenius/cinepi5/blob/main/docs/howard-rice.md), also develops [Say the Name](https://saythename.cricket/#sensory), an assistive communication project. His developer profile includes additional projects and licensing contact information.
