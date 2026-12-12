@@ -43,7 +43,7 @@ The image of Metatron as a scribe has personal meaning for Howard “Cricket” 
 ## Selected projects
 
 - [Ezmerelda](https://github.com/therealstablegenius/Ezmerelda1) — A Raspberry Pi 5 assistant built on AXIOM0 that reads local sensors and supports offline speech and optional chat through Ollama.
-- [CinePi5 Cloud Edition](https://github.com/therealstablegenius/cinepi5/tree/cloud-edition) brings iPhone camera contribution, Blueback Radio production controls, and cloud storage into an independent studio workflow.
+- [Blueback Broadcast Cloud Edition (formerly CinePi5)](https://github.com/therealstablegenius/cinepi5/tree/cloud-edition) brings iPhone camera contribution, Blueback Radio production controls, and cloud storage into an independent studio workflow.
 - [Blueback Radio](https://bluebackradio.com) connects Rice’s work as DJ Section8 with the tools he develops for live production.
 - [AfroLedger](https://afroledger.org) is home to AfroKoin, which Rice began developing after serving as secretary for the Mayor’s Commission on Reparations in Kansas City, Missouri. His goal is to give businesses a way to fund reparations for Foundational Black Americans.
 - **GodKoin** is Rice’s faith-inspired AfroLedger project for recognizing divine deeds. Its purpose is to honor people who serve others through good deeds that please God.

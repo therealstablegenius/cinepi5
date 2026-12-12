@@ -1,4 +1,4 @@
-# Raspberry Pi 5 edition
+# Blueback Broadcast™ — Raspberry Pi edition
 
 Powered by **[Blueback Sync™ by Howard Rice](../../docs/blueback-sync.md)**, the Blueback Radio phone-camera contribution implementation.
 

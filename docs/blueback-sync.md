@@ -2,16 +2,16 @@
 
 **Wireless iPhone camera contribution technology for broadcasting, filmmaking and multicamera production.**
 
-Blueback Sync™ is the project name adopted for the smartphone camera contribution implementation developed under the direction of Howard Rice (Howard Steven Rice), technology entrepreneur, for Blueback Radio in Kansas City, Missouri, and adapted into CinePi5. This specific implementation originated in the Blueback Radio and CinePi5 development work.
+Blueback Sync™ is the project name adopted for the smartphone camera contribution implementation developed under the direction of Howard Rice (Howard Steven Rice), technology entrepreneur, for Blueback Radio in Kansas City, Missouri, and adapted into CinePi5, now branded Blueback Broadcast™. This specific implementation originated in the Blueback Radio and CinePi5 development work.
 
 - Project lead: Howard Rice (GitHub: [therealstablegenius](https://github.com/therealstablegenius))
 - Originating project: Blueback Radio
 - Platforms: Raspberry Pi 5, Windows, macOS, Linux; iPhone Safari sender
-- Related software: [CinePi5](https://github.com/therealstablegenius/cinepi5)
+- Related software: [Blueback Broadcast (formerly CinePi5)](https://github.com/therealstablegenius/cinepi5)
 
 ## Technical features
 
-Authenticated local HTTPS, QR camera pairing, browser-based WebRTC signaling, direct encrypted media, front/rear camera selection, optional microphone audio, resolution targets and device-dependent torch controls. The Raspberry Pi service supports receiver windows for OBS capture; CinePi5 Native adds local webcams, eight source slots, preview/program switching and video-only recording in its desktop preview.
+Authenticated local HTTPS, QR camera pairing, browser-based WebRTC signaling, direct encrypted media, front/rear camera selection, optional microphone audio, resolution targets and device-dependent torch controls. The Raspberry Pi service supports receiver windows for OBS capture; Blueback Broadcast Native adds local webcams, eight source slots, preview/program switching and video-only recording in its desktop preview.
 
 ## Development record
 

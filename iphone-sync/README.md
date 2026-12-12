@@ -1,4 +1,4 @@
-# CinePi5 iPhone Sync — Blueback Radio integration
+# Blueback Broadcast™ iPhone Sync — Blueback Radio integration
 
 Powered by **[Blueback Sync™ by Howard Rice](../docs/blueback-sync.md)**, the Blueback Radio phone-camera contribution implementation.
 

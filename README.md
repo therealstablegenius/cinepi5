@@ -1,8 +1,12 @@
-# CinePi5 — Cinema & Multicamera Production by Howard Rice
+# Blueback Broadcast™ — Distributed Video Production by Howard Rice
+
+**Formerly CinePi5. Every phone a camera. Every location a newsroom.**
+
+Blueback Broadcast™ is Howard Rice Media's broadcast production platform for independent news agencies, creators, churches and event producers. Its project-specific Blueback Sync™ implementation connects authorized smartphone cameras to production workstations, reducing the need for dedicated camera and transmission hardware when suitable phones and networks are already available.
 
 **Choose your edition.**
 
-**[Blueback Sync™ by Howard Rice](docs/blueback-sync.md)** — wireless iPhone camera contribution technology originating in Blueback Radio, Kansas City, Missouri, and shared by both CinePi5 editions. [Attribution and rights notice](NOTICE.md) · [Citation metadata](CITATION.cff)
+**[Blueback Sync™ by Howard Rice](docs/blueback-sync.md)** — wireless iPhone camera contribution technology originating in Blueback Radio, Kansas City, Missouri, and shared by both Blueback Broadcast editions. [Attribution and rights notice](NOTICE.md) · [Citation metadata](CITATION.cff)
 
  Developed by Howard Rice / CineSoft Labs. Both editions use the Blueback Radio iPhone camera contribution workflow: secure QR pairing and direct WebRTC video on a private network.
 
@@ -19,6 +23,10 @@
 
 [Build instructions and platform installers](editions/native/README.md) · [Version history](VERSIONS.md) · [Build workflow](.github/workflows/native-build.yml) · [Actions artifacts](https://github.com/therealstablegenius/cinepi5/actions)
 
+## Newsroom use case
+
+Field reporters can contribute from authorized iPhones; a producer can select sources, monitor feeds and record local program video. Remote WAN contribution is a separate cloud preview requiring deployment and real-device validation. No guaranteed savings, broadcast-grade synchronization or performance is claimed.
+
 ## Status
 
 Native desktop is a preview source release. Packaged installers require successful platform builds; hardware tests, code signing and notarization are outstanding. Existing Pi installers and drivers are preserved, not requalified by this release. Both editions require trusted HTTPS for iPhone camera permissions; no frame-accurate genlock, automatic footage transfer, or remote WAN relay is implemented. Do not expose the local camera server to the public internet.
@@ -26,6 +34,10 @@ Native desktop is a preview source release. Packaged installers require successf
 ## Blueback Sync Cloud — remote camera preview
 
 [Cloud deployment and remote camera guide](cloud/README.md) · Cloudflare SFU + TURN, licensed studio invitations and verified release downloads. Separate optional service; deployment and real-device tests required.
+
+## Intellectual property
+
+Blueback Broadcast™ and Blueback Sync™ are claimed project marks of Howard Rice. See [rights notice](NOTICE.md) and [technology attribution](docs/blueback-sync.md). The repository retains its historical CinePi5 identifiers for compatibility. Public source does not establish patent rights or make third-party technology proprietary.
 
 ## About the developer
 

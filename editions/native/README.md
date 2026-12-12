@@ -1,4 +1,4 @@
-# CinePi5 Native — 1.0.0 preview
+# Blueback Broadcast™ Native — 1.0.0 preview
 
 Powered by **[Blueback Sync™ by Howard Rice](../../docs/blueback-sync.md)**, the Blueback Radio phone-camera contribution implementation.
 

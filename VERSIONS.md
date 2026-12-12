@@ -1,4 +1,6 @@
-# CinePi5 version catalog
+# Blueback Broadcast™ version catalog
+
+Formerly CinePi5; historical installer and service identifiers are retained.
 
 | Version | Edition | Status |
 |---|---|---|

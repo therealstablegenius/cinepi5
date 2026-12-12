@@ -1,4 +1,4 @@
-# Blueback Sync Cloud — remote contribution preview
+# Blueback Broadcast™ — Blueback Sync Cloud — remote contribution preview
 Technology directed by Howard Rice. Separate optional cloud service; existing LAN editions remain intact.
 
 ## Architecture

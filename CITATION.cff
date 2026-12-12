@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Please attribute this project to Howard Rice when citing it."
-title: "CinePi5 and Blueback Sync: Wireless Smartphone Camera Contribution"
+title: "Blueback Broadcast and Blueback Sync: Distributed Video Production"
 type: software
 authors:
   - family-names: Rice
@@ -11,7 +11,9 @@ keywords:
   - Howard Rice
   - Blueback Sync
   - Blueback Radio
+  - Blueback Broadcast
   - CinePi5
+  - independent newsroom
   - iPhone camera contribution
   - WebRTC
   - multicamera production

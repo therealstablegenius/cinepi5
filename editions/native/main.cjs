@@ -19,8 +19,8 @@ app.whenReady().then(()=>{
   });
   handle('export-ca',async()=>{if(!host)throw Error('Start phone sync first.');const d=await dialog.showSaveDialog(win,{defaultPath:'cinepi5-ca.crt'});if(!d.canceled){await fs.copyFile(host.caPath,d.filePath);return true;}return false;});
   handle('signal',async d=>{if(!host)throw Error('Start phone sync first.');const result=host.signals.handle(d);if(d.action==='create')result.qr=await QR.toDataURL(host.origin+'/phone?code='+result.code);return result;});
-  handle('save-recording',async(data,ext)=>{if(!(data instanceof Uint8Array)||data.byteLength>550*1024*1024)throw Error('Invalid recording');if(!['webm','mp4'].includes(ext))throw Error('Unsupported format');const d=await dialog.showSaveDialog(win,{defaultPath:'CinePi5-'+Date.now()+'.'+ext,filters:[{name:'Video',extensions:[ext]}]});if(d.canceled)return false;await fs.writeFile(d.filePath,data,{flag:'w'});return true;});
-  win=new BrowserWindow({width:1440,height:960,minWidth:840,minHeight:620,title:'CinePi5 Native',webPreferences:{preload:path.join(__dirname,'preload.cjs'),contextIsolation:true,sandbox:true,nodeIntegration:false}});
+  handle('save-recording',async(data,ext)=>{if(!(data instanceof Uint8Array)||data.byteLength>550*1024*1024)throw Error('Invalid recording');if(!['webm','mp4'].includes(ext))throw Error('Unsupported format');const d=await dialog.showSaveDialog(win,{defaultPath:'Blueback-Broadcast-'+Date.now()+'.'+ext,filters:[{name:'Video',extensions:[ext]}]});if(d.canceled)return false;await fs.writeFile(d.filePath,data,{flag:'w'});return true;});
+  win=new BrowserWindow({width:1440,height:960,minWidth:840,minHeight:620,title:'Blueback Broadcast Native',webPreferences:{preload:path.join(__dirname,'preload.cjs'),contextIsolation:true,sandbox:true,nodeIntegration:false}});
   win.webContents.setWindowOpenHandler(()=>({action:'deny'}));win.webContents.on('will-navigate',e=>e.preventDefault());
   win.loadFile(here);
 });

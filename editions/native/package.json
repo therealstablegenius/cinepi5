@@ -1,7 +1,7 @@
 {
   "name": "cinepi5-native",
   "version": "1.0.0",
-  "description": "CinePi5 native multicamera production preview",
+  "description": "Blueback Broadcast native multicamera production preview",
   "author": "Howard Rice / CineSoft Labs",
   "main": "main.cjs",
   "scripts": {
@@ -19,7 +19,7 @@
   },
   "build": {
     "appId": "com.cinesoft.cinepi5",
-    "productName": "CinePi5 Native",
+    "productName": "Blueback Broadcast Native",
     "files": [
       "*.cjs",
       "studio.html",
@@ -43,8 +43,8 @@
         "zip"
       ],
       "extendInfo": {
-        "NSCameraUsageDescription": "CinePi5 uses your selected local camera for production.",
-        "NSMicrophoneUsageDescription": "CinePi5 uses a microphone only when selected."
+        "NSCameraUsageDescription": "Blueback Broadcast uses your selected local camera for production.",
+        "NSMicrophoneUsageDescription": "Blueback Broadcast uses a microphone only when selected."
       }
     },
     "win": {
