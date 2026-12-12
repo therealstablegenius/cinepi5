@@ -12,6 +12,8 @@ Several of Howard Rice’s projects run on AXIOM0, the local-first software runt
 
 ## Selected projects
 
+- [Ezmerelda](https://github.com/therealstablegenius/Ezmerelda1) — A Raspberry Pi 5 assistant built on AXIOM0 that reads local sensors and supports offline speech and optional chat through Ollama.
+- **Metatron** — A portable disaster-response and site-monitoring system that connects ESP32-S3 sensor nodes to a Raspberry Pi 5 and a phone dashboard. AXIOM0 uses sensor readings and incident history to recommend actions for operators.
 - [CinePi5 Cloud Edition](https://github.com/therealstablegenius/cinepi5/tree/cloud-edition) brings iPhone camera contribution, Blueback Radio production controls, and cloud storage into an independent studio workflow.
 - [Blueback Radio](https://bluebackradio.com) connects Rice’s work as DJ Section8 with the tools he develops for live production.
 - [AfroLedger](https://afroledger.org) is home to AfroKoin, which Rice began developing after serving as secretary for the Mayor’s Commission on Reparations in Kansas City, Missouri. His goal is to give businesses a way to fund reparations for Foundational Black Americans.
