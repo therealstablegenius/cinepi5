@@ -12,9 +12,11 @@ Several of Howard Rice’s projects run on AXIOM0, the local-first software runt
 
 ## Metatron and the Enoch tradition
 
-A portable disaster-response and site-monitoring system that connects ESP32-S3 sensor nodes to a Raspberry Pi 5 and a phone dashboard. AXIOM0 uses sensor readings and incident history to recommend actions for operators.
+Rice developed Metatron as a portable disaster-response and site-monitoring device that connects ESP32-S3 sensor nodes to a Raspberry Pi 5 and a phone dashboard. AXIOM0 uses sensor readings and incident history to recommend actions for operators.
 
-The biblical connection begins with Enoch. Genesis 5:24 says that Enoch walked with God and that God took him. Centuries later, the Jewish mystical text *3 Enoch* identifies Enoch with the angel Metatron. Another Jewish tradition calls Metatron the Great Scribe. That image of a keeper of records has a practical parallel in Rice’s system: Metatron preserves an incident history so an operator can see what happened before deciding how to respond. [Enoch and Metatron in Jewish tradition](https://doi.org/10.23943/princeton/9780691181325.003.0013) · [The Great Scribe tradition](https://www.marquette.edu/maqom/Chapter%203.pdf)
+The biblical connection begins with Enoch. Genesis 5:24 says that Enoch walked with God and that God took him. Centuries later, the Jewish mystical text *3 Enoch* identifies Enoch with the angel Metatron. Another Jewish tradition calls Metatron the Great Scribe. [Enoch and Metatron in Jewish tradition](https://doi.org/10.23943/princeton/9780691181325.003.0013) · [The Great Scribe tradition](https://www.marquette.edu/maqom/Chapter%203.pdf)
+
+The image of Metatron as a scribe has personal meaning for Howard “Cricket” Rice. As a deputy city clerk in Kansas City, Missouri, Rice served as a civic scribe. He prepared meeting minutes and recorded council actions so residents could trace a decision back to the meeting where it was made. He carried that practice into his Metatron device. Its incident history lets an operator look back at what the sensors detected and in what order before deciding how to respond.
 
 ## Selected projects
 
