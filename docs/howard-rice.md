@@ -12,7 +12,11 @@ Several of Howard Rice’s projects run on AXIOM0, the local-first software runt
 
 ## Metatron and the Enoch tradition
 
-Rice developed Metatron as a portable disaster-response and site-monitoring device that connects ESP32-S3 sensor nodes to a Raspberry Pi 5 and a phone dashboard. AXIOM0 uses sensor readings and incident history to recommend actions for operators.
+Howard “Cricket” Rice designed Metatron as a portable field station for disaster response and site monitoring. It can be set up at a fixed site or carried in a response vehicle. ESP32-S3 sensor nodes collect readings in the field. A Raspberry Pi 5 brings those readings together, and a phone dashboard gives the operator a way to review conditions at the site.
+
+When equipment reports a fault, AXIOM0 considers the new observation alongside earlier reports from the same incident. Ollama runs the language model locally to help recommend a next step. The operator can review what the system observed, the sequence of events, and why it recommends continued observation, an inspection, or a recovery action.
+
+A network switch illustrates how the system is designed to work. A single fault report can be logged for observation. Repeated reports can prompt a restart recommendation. Recovery rules limit repeat attempts and require operator approval for a critical switch. Live restart capability depends on configured hardware adapters, trusted telemetry, and device credentials. The incident record preserves the observations and the decision for later review.
 
 The biblical connection begins with Enoch. Genesis 5:24 says that Enoch walked with God and that God took him. Centuries later, the Jewish mystical text *3 Enoch* identifies Enoch with the angel Metatron. Another Jewish tradition calls Metatron the Great Scribe. [Enoch and Metatron in Jewish tradition](https://doi.org/10.23943/princeton/9780691181325.003.0013) · [The Great Scribe tradition](https://www.marquette.edu/maqom/Chapter%203.pdf)
 
