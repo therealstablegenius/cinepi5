@@ -1,5 +1,7 @@
 # CinePi5 Native — 1.0.0 preview
 
+Powered by **[Blueback Sync™ by Howard Rice](../../docs/blueback-sync.md)**, the Blueback Radio phone-camera contribution implementation.
+
 [Choose an edition](../../README.md) · [Version catalog](../../VERSIONS.md) · [GitHub Actions builds](https://github.com/therealstablegenius/cinepi5/actions)
 
 An Electron desktop application with a bundled LAN HTTPS/WebRTC pairing server, sharing the Raspberry Pi edition's original Blueback phone sender web assets. No Pi, Python runtime or external streaming provider required for desktop use. Built-in USB/webcam inputs, eight source slots, preview/program hard cuts and video-only WebM recording.

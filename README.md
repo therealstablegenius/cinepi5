@@ -1,6 +1,10 @@
-# CinePi5 — Cinema & Multicamera Production
+# CinePi5 — Cinema & Multicamera Production by Howard Rice
 
-**Choose your edition.** Developed by Howard Rice / CineSoft Labs. Both editions use the Blueback Radio iPhone camera contribution workflow: secure QR pairing and direct WebRTC video on a private network.
+**Choose your edition.**
+
+**[Blueback Sync™ by Howard Rice](docs/blueback-sync.md)** — wireless iPhone camera contribution technology originating in Blueback Radio, Kansas City, Missouri, and shared by both CinePi5 editions. [Attribution and rights notice](NOTICE.md) · [Citation metadata](CITATION.cff)
+
+ Developed by Howard Rice / CineSoft Labs. Both editions use the Blueback Radio iPhone camera contribution workflow: secure QR pairing and direct WebRTC video on a private network.
 
 | Edition | Runs on | Version | Installation |
 |---|---|---|---|

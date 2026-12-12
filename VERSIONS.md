@@ -9,3 +9,7 @@
 | 4.1.0 | Raspberry Pi camera | Historical Cinipi5ultimate.txt |
 
 Versions are edition-specific; the native application does not replace the original Pi camera pipeline. See each edition's guide for its exact prerequisites. Git commit history is the source history; these entries are not claims of published binary releases.
+
+## Shared technology
+
+[Blueback Sync™ by Howard Rice](docs/blueback-sync.md) — shared phone-camera contribution implementation. See the development history and rights notice.

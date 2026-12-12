@@ -1,5 +1,7 @@
 # Raspberry Pi 5 edition
 
+Powered by **[Blueback Sync™ by Howard Rice](../../docs/blueback-sync.md)**, the Blueback Radio phone-camera contribution implementation.
+
 [Choose another edition](../../README.md) · [iPhone Sync detailed guide](../../iphone-sync/README.md)
 
 ## Requirements

@@ -1,5 +1,7 @@
 # CinePi5 iPhone Sync — Blueback Radio integration
 
+Powered by **[Blueback Sync™ by Howard Rice](../docs/blueback-sync.md)**, the Blueback Radio phone-camera contribution implementation.
+
 Reuses the Blueback Radio Phone Contribution package's Python signaling implementation and browser WebRTC sender/receiver, adapted for CinePi5. This is a separate optional service for Raspberry Pi 5 and other Debian-based Linux hosts. Existing CinePi5 installers, CSI cameras and drivers are untouched.
 
 ## Install on Raspberry Pi OS
