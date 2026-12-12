@@ -1,0 +1,19 @@
+# Howard “Cricket” Rice | Kansas City technology entrepreneur
+
+Howard Rice is a full-stack developer and the founder of Howard Rice Media. His work spans assistive communication, independent broadcasting, local-first AI, and community software.
+
+## Say the Name
+
+Rice’s flagship accessibility project gives people who have difficulty speaking a way to express everyday needs using a touchscreen phrase board and text-to-speech. The project includes a sensory page that families, caregivers, and prospective partners can explore. [Open Say the Name’s sensory page](https://saythename.cricket/#sensory).
+
+## Selected projects
+
+- [CinePi5 Cloud Edition](https://github.com/therealstablegenius/cinepi5/tree/cloud-edition) brings iPhone camera contribution, Blueback Radio production controls, and cloud storage into an independent studio workflow.
+- [Blueback Radio](https://bluebackradio.com) connects Rice’s work as DJ Section8 with the tools he develops for live production.
+- [AfroLedger](https://afroledger.org) explores community rewards, treasury design, and human verification.
+- [Truck It Up! Freight Run](https://beatchochin.itch.io/truck-it-up) is Rice’s two-player freight strategy game.
+- [AXIOM0 Living City](https://github.com/therealstablegenius/axiom0) explores local-first municipal intelligence.
+
+## Licensing and partnerships
+
+To discuss a Say the Name pilot, software licensing, or a custom deployment, tell Howard Rice Media which project you’re interested in, who would use it, and how many sites you have in mind. [Contact Howard Rice Media about licensing](mailto:therealhowardrice@gmail.com?subject=Howard%20Rice%20Media%20licensing%20inquiry).
