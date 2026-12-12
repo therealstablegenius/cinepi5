@@ -1,0 +1,31 @@
+name = "blueback-sync-api"
+main = "src/worker.mjs"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[assets]
+directory = "./web"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+[[durable_objects.bindings]]
+name = "CAMERAS"
+class_name = "CameraSession"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["CameraSession"]
+
+# Run configure.mjs with the actual D1 database UUID before deployment.
+[[d1_databases]]
+binding = "DB"
+database_name = "blueback-sync-db"
+database_id = "REPLACE_WITH_D1_UUID"
+
+[[r2_buckets]]
+binding = "RELEASES"
+bucket_name = "blueback-sync-releases"
+
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "blueback-sync-media"

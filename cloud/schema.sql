@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS licenses (
+ id TEXT PRIMARY KEY, key_hash TEXT UNIQUE NOT NULL, label TEXT NOT NULL,
+ expires INTEGER NOT NULL, revoked INTEGER NOT NULL DEFAULT 0
+);
+CREATE TABLE IF NOT EXISTS releases (
+ platform TEXT NOT NULL, channel TEXT NOT NULL, version TEXT NOT NULL,
+ object_key TEXT NOT NULL, sha256 TEXT NOT NULL, signature TEXT NOT NULL,
+ PRIMARY KEY(platform,channel)
+);

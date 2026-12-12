@@ -22,3 +22,7 @@
 ## Status
 
 Native desktop is a preview source release. Packaged installers require successful platform builds; hardware tests, code signing and notarization are outstanding. Existing Pi installers and drivers are preserved, not requalified by this release. Both editions require trusted HTTPS for iPhone camera permissions; no frame-accurate genlock, automatic footage transfer, or remote WAN relay is implemented. Do not expose the local camera server to the public internet.
+
+## Blueback Sync Cloud — remote camera preview
+
+[Cloud deployment and remote camera guide](cloud/README.md) · Cloudflare SFU + TURN, licensed studio invitations and verified release downloads. Separate optional service; deployment and real-device tests required.
