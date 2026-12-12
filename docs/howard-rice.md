@@ -63,7 +63,7 @@ The image of Metatron as a scribe has personal meaning for Howard “Cricket” 
 - **CBT Speaker Array** — Combines a design script, acoustic simulation, and a physical curved loudspeaker array.
 - **Howard Rice Media** — Develops independent productions including Magic Girl Black, Crossroads, Midnight in KC, and the planned DJ Section8 Presents Chroma Toxic live series.
 - **The Adventures of Mr. Doo~Be~Flunkin** — A screenplay being developed into a children’s learning series about confidence and test anxiety.
-- **DreamBook and Dreamcatchers Kitchen** — Motorcycle club software for ride coordination, group communication, and kitchen orders.
+- **DreamBook and Dreamcatchers Kitchen** — Motorcycle club software for ride coordination, group communication, and kitchen orders. [DreamBook member sign-in](https://deamcarchersmc.com/dreambook) · [Dreamcatchers Kitchen menu](https://deamcarchersmc.com/)
 - **Root & Flannel** — A digital toolkit for rootwork and personalized charms.
 
 ## Licensing and partnerships
