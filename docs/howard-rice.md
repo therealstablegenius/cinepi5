@@ -18,6 +18,24 @@ When equipment reports a fault, AXIOM0 considers the new observation alongside e
 
 A network switch illustrates how the system is designed to work. A single fault report can be logged for observation. Repeated reports can prompt a restart recommendation. Recovery rules limit repeat attempts and require operator approval for a critical switch. Live restart capability depends on configured hardware adapters, trusted telemetry, and device credentials. The incident record preserves the observations and the decision for later review.
 
+### Mobile station — monitoring from a response vehicle
+
+The vehicle carries its own working station. Its parts list specifies four general-purpose ESP32-S3 nodes, a Raspberry Pi 5 hub with 16 GB of memory, and a 2 TB NVMe drive. A second Pi 5 is recommended for camera and audio processing. This division lets the hub keep recording events and serving the dashboard while the other computer handles a camera feed. A smaller solo configuration calls for two general-purpose nodes and one hub.
+
+The vehicle configuration calls for two presence sensors, two power monitors, and two environmental modules in its recommended sensor mix. A local Wi-Fi access point lets an operator open the dashboard on a phone. A low-light USB camera can provide a visual check; thermal imaging and a compatible Cadillac STS night-vision system are optional inputs. Regulated vehicle power and short-duration backup power are designed to give the computers time to save data and shut down when vehicle power drops.
+
+### Base station — maintaining the site record
+
+The fixed configuration specifies six general-purpose ESP32-S3 nodes and four presence sensors. It budgets for three environmental modules and three power monitors, allowing readings from several parts of a site to be compared. The base uses the same 16 GB Pi 5 hub and 2 TB local drive as the vehicle, with a second Pi recommended for heavier media processing. A Gigabit Ethernet switch connects local equipment, and Wi-Fi brings the dashboard to an operator’s phone or workstation.
+
+The hub runs an MQTT message broker, which receives short reports from individual nodes. It stores events, selected video clips, and the audit record. From the dashboard, an operator can check which node reported, its last heartbeat, incidents on the site map, and equipment health. A missed heartbeat and a reported change in the environment are different observations. Keeping both in the timeline helps the next operator understand what the equipment actually reported.
+
+### Field-to-base handoff — a loss of cellular service
+
+Suppose a vehicle crew sees a power warning while its 5G link is down. The design calls for the vehicle hub to save the event locally and keep its dashboard available over local Wi-Fi. If fitted, LoRa can carry small telemetry messages; video clips stay on local storage. Once the configured IP link returns, queued events can be forwarded for review at base. A later shift can then see the original warning in context, alongside subsequent readings and the operator’s decision.
+
+These are design configurations from Rice’s device description and bill of materials. The acceptance checklist calls for disconnecting 5G for ten minutes, checking that the local dashboard stays available, and confirming that queued events forward after reconnection. It also calls for interrupting vehicle power to test graceful shutdown. Field performance and unattended runtime require measurements on the assembled equipment.
+
 The biblical connection begins with Enoch. Genesis 5:24 says that Enoch walked with God and that God took him. Centuries later, the Jewish mystical text *3 Enoch* identifies Enoch with the angel Metatron. Another Jewish tradition calls Metatron the Great Scribe. [Enoch and Metatron in Jewish tradition](https://doi.org/10.23943/princeton/9780691181325.003.0013) · [The Great Scribe tradition](https://www.marquette.edu/maqom/Chapter%203.pdf)
 
 The image of Metatron as a scribe has personal meaning for Howard “Cricket” Rice. As a deputy city clerk in Kansas City, Missouri, Rice served as a civic scribe. He prepared meeting minutes and recorded council actions so residents could trace a decision back to the meeting where it was made. He carried that practice into his Metatron device. Its incident history lets an operator look back at what the sensors detected and in what order before deciding how to respond.
