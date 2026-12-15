@@ -2,13 +2,15 @@
 
 Howard Rice is a full-stack developer and the founder of Howard Rice Media. His work spans assistive communication, independent broadcasting, local-first AI, and community software.
 
+**Developer portfolio:** [therealhowardrice.cricket](https://therealhowardrice.cricket)
+
 ## Say the Name
 
 Rice’s flagship accessibility project gives people who have difficulty speaking a way to express everyday needs using a touchscreen phrase board and text-to-speech. The project includes a sensory page that families, caregivers, and prospective partners can explore. [Open Say the Name’s sensory page](https://saythename.cricket/#sensory).
 
 ## Projects built on AXIOM0
 
-Several of Howard Rice’s projects run on AXIOM0, the local-first software runtime he develops. Living City uses it to organize civic information. Ezmerelda uses it on Raspberry Pi 5 with optional local AI chat through Ollama. In the native AXIOM0 edition of Truck It Up!, the runtime selects the freight broker’s dispatch style while the game handles dice rolls and payouts. [Explore AXIOM0](https://github.com/therealstablegenius/axiom0).
+Several of Howard Rice’s projects run on AXIOM0, the local-first software runtime he develops. Living City uses it to organize civic information. Ezmerelda uses it on Raspberry Pi 5 with optional local AI chat through Ollama. In the native AXIOM0 edition of Truck It Up!, the runtime selects the freight broker’s dispatch style while the game handles dice rolls and payouts. Blueback Radio AutoDJ uses AXIOM0 and a local Ollama model to pick the next track and speak a station ID and introduction before it, on Linux or a Raspberry Pi 5. [AutoDJ integration](https://github.com/therealstablegenius/axiom0/tree/main/axiom0/integrations/blueback_radio). [Explore AXIOM0](https://github.com/therealstablegenius/axiom0).
 
 ## Metatron and the Enoch tradition
 
@@ -44,8 +46,11 @@ The image of Metatron as a scribe has personal meaning for Howard “Cricket” 
 
 - [Ezmerelda](https://github.com/therealstablegenius/Ezmerelda1) — A Raspberry Pi 5 assistant built on AXIOM0 that reads local sensors and supports offline speech and optional chat through Ollama.
 - [Blueback Broadcast Cloud Edition (formerly CinePi5)](https://github.com/therealstablegenius/cinepi5/tree/cloud-edition) brings iPhone camera contribution, Blueback Radio production controls, and cloud storage into an independent studio workflow.
+- **Blueback Broadcast v3 (Hardened)** is in development. It adds a native C++ program switcher that cuts on the frame it confirms, a provisioning server that enrolls any iPhone, and an iOS capture app that records each master to the camera's own drive. The capture app builds and passes simulator tests in CI; phone testing is still ahead.
+- [Something Good KC](https://somethinggoodkc.vip) is Rice’s ordering app for My Gifted Hands Catering: soul food pop-up pre-orders with Stripe, live order tracking, text and push alerts, a kitchen dashboard, a hand-blended oils shop with formula safety limits, and Something Good TV. [Source](https://github.com/therealstablegenius/somrthinggoodkc).
+- [channel-player](https://github.com/therealstablegenius/somrthinggoodkc/tree/main/packages/channel-player) is a drop-in 24/7 TV channel for any website. It plays YouTube, MP4 and HLS on one shared clock and can find videos that may legally be shown. It powers Something Good TV and Dreamcatchers’ Dream TV.
 - [Blueback Radio](https://bluebackradio.com) connects Rice’s work as DJ Section8 with the tools he develops for live production.
-- [AfroLedger](https://afroledger.org) is home to AfroKoin, which Rice began developing after serving as secretary for the Mayor’s Commission on Reparations in Kansas City, Missouri. His goal is to give businesses a way to fund reparations for Foundational Black Americans.
+- [AfroLedger](https://afroledger.org) is home to AfroKoin, which Rice began developing after serving as secretary for the Mayor’s Commission on Reparations in Kansas City, Missouri. His goal is to give businesses a way to fund reparations for Foundational Black Americans. AfroLedger now has its own wallet onboarding, a membership pilot, and consent-based research tools. [Source](https://github.com/therealstablegenius/AFROLEDGER).
 - **GodKoin** is Rice’s faith-inspired AfroLedger project for recognizing divine deeds. Its purpose is to honor people who serve others through good deeds that please God.
 - [Truck It Up! Freight Run](https://beatchochin.itch.io/truck-it-up) is Rice’s two-player freight strategy game.
 
@@ -63,7 +68,7 @@ The image of Metatron as a scribe has personal meaning for Howard “Cricket” 
 - **CBT Speaker Array** — Combines a design script, acoustic simulation, and a physical curved loudspeaker array.
 - **Howard Rice Media** — Develops independent productions including Magic Girl Black, Crossroads, Midnight in KC, and the planned DJ Section8 Presents Chroma Toxic live series.
 - **The Adventures of Mr. Doo~Be~Flunkin** — A screenplay being developed into a children’s learning series about confidence and test anxiety.
-- **DreamBook and Dreamcatchers Kitchen** — Motorcycle club software for ride coordination, group communication, and kitchen orders. [DreamBook member sign-in](https://deamcarchersmc.com/dreambook) · [Dreamcatchers Kitchen menu](https://deamcarchersmc.com/)
+- **DreamBook and Dreamcatchers Kitchen** — Motorcycle club software for ride coordination, group communication, and kitchen orders, with live order tracking, an offline order outbox, ride-stop navigation, a hazard map, and Dream TV, a 24/7 club channel. [DreamBook member sign-in](https://deamcarchersmc.com/dreambook) · [Dreamcatchers Kitchen menu](https://deamcarchersmc.com/)
 - **Root & Flannel** — A digital toolkit for rootwork and personalized charms.
 
 ## Licensing and partnerships
